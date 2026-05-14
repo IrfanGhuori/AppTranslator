@@ -1,0 +1,184 @@
+
+<p align='center'>
+ <a href='https://github.com/sponsors/IrfanGhuori'>
+  <img src='assets/img/image.png' width=150 />
+ </a>
+</p>
+
+<p align='center'>
+Please, consider <a href="https://github.com/sponsors/IrfanGhuori">sponsor this project ❤️</a> 
+</p>
+
+
+[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/Irfan_Ghuori) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/irfan.whitehead) 
+[![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/irfanghuori_) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/irfanghuoridev) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=LinkedIn&logoColor=white)](https://linkedin.com/in/irfan-ghuori) 
+[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=white)](https://github.com/IrfanGhuori)
+
+
+# AppTranslator
+Beautiful and lightweight Google Translate jQuery Plugin for websites.
+Modern and lightweight Google Translate jQuery Plugin with fully customizable language support.
+
+## Table of Contents
+
+- [Demo](#demo)
+- [CSS Example](#css-example)
+- [Features](#features)
+- [Folder Structure](#folder-structure)
+- [Browser Support](#browser-support)
+- [Available Google Language Codes](#available-google-language-codes)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Customization](#customization)
+- [Notes](#notes)
+- [License](#license)
+
+## Demo
+
+- Select a language from the language bar.
+- The plugin will load Google Translate and automatically apply the selected language to the page.
+
+## CSS Example
+
+```css
+.gt-btn{
+    background:#007bff;
+    color:#fff;
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+.gt-btn:hover {
+    opacity: 0.9;
+}
+```
+I set simple HTML you can easily design it as you wish. It supports every open-source CSS framework like Bootstrap, Tailwind, Laravel, WordPressetc. You can also use custom CSS to style the buttons and layout.
+
+## Features
+
+- ✔ English & Urdu Only
+- ✔ Custom Language Buttons
+- ✔ Hide Google Translate Top Bar
+- ✔ Hide Google Branding & Links
+- ✔ Lightweight & Fast
+- ✔ Easy Integration
+- ✔ Fully Customizable
+- ✔ jQuery Plugin Based
+- ✔ Responsive Design
+
+## Folder Structure
+
+``` bash
+project/
+│
+├── index.html
+├── style.css
+└── google-translate-plugin.js
+```
+## Browser Support
+- Chrome
+- Firefox
+- Edge
+- Safari
+- Opera
+
+## Available Google Language Codes
+
+| Language | Code    |
+| -------- | ------- |
+| English  | `en`    |
+| Urdu     | `ur`    |
+| Arabic   | `ar`    |
+| Hindi    | `hi`    |
+| Turkish  | `tr`    |
+| French   | `fr`    |
+| Chinese  | `zh-CN` |
+| German   | `de`    |
+| Spanish  | `es`    |
+| Russian  | `ru`    |
+
+More language codes can be found in the [Google Translate API documentation](https://cloud.google.com/translate/docs/languages).
+
+## Installation
+
+1. Clone or download this repository.
+2. Open `index.html` in a browser.
+3. The project uses jQuery from CDN and the Google Translate script.
+4. Use on the Localhost or any web server environment to test the translation functionality.(Important: Google Translate may not work properly when opened directly from the file system due to CORS restrictions.)
+
+## Usage
+
+1. Add a wrapper element with language buttons using `data-lang` attributes:
+
+```html
+<div id="translator">
+  <ul>
+    <li data-lang="en">English</li>
+    <li data-lang="ur">Urdu</li>
+    <li data-lang="de">German</li>
+    <li data-lang="hi">हिन्दी</li>
+  </ul>
+</div>
+```
+OR 
+
+```html
+<div id="translator">
+  <button class="gt-btn" data-lang="en">English</button>
+  <button class="gt-btn" data-lang="ur">Urdu</button>
+  <button class="gt-btn" data-lang="de">German</button>
+  <button class="gt-btn" data-lang="hi">हिन्दी</button>
+</div>
+```
+iMPPORTANT IS TO USE `data-lang` ATTRIBUTE TO SPECIFY THE LANGUAGE CODE FOR EACH BUTTON OR LIST ITEM.
+
+2. Include jQuery and the plugin script:
+
+```html
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="assets/google-translate-plugin.js"></script>
+```
+
+3. Initialize the plugin:
+
+```html
+<script>
+  $("#translator").customGoogleTranslate();
+</script>
+```
+
+## Customization
+
+- Change the default page language by passing options:
+
+```js
+$("#translator").customGoogleTranslate({
+  defaultLanguage: "en"
+});
+```
+
+- Add or remove supported languages by updating the `data-lang` buttons.
+- Customize button styles in `assets/style.css`.
+
+## Notes
+
+- The plugin hides Google Translate branding and the native widget UI using CSS.
+- It relies on Google Translate's external script, so translation requires an internet connection.
+
+## Contributing
+
+Contributions are welcome! If you want to help improve this project:
+
+1. Fork the repository.
+2. Create a new branch for your feature or fix.
+3. Make your changes and add clear commit messages.
+4. Open a pull request with a description of your changes.
+
+Please keep changes simple and compatible with the existing plugin structure.
+
+## License
+
+This project is available under the MIT License. Feel free to reuse and adapt it for your own website.

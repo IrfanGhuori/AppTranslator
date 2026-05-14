@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Custom Google Translate Plugin</title>
+
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+
+<div id="translator">
+
+    <ul>
+        <li data-lang="en">English</li>
+        <li data-lang="ur">Urdu</li>
+        <li data-lang="de">German</li>
+        <li data-lang="hi">हिन्दी</li>
+    </ul>
+
+</div>
+
+<h1>Hello World</h1>
+
+<p>
+This website supports English and Urdu translation.
+</p>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script src="assets/google-translate-plugin.js"></script>
+
+<script>
+
+$("#translator").customGoogleTranslate();
+
+</script>
+
+</body>
+</html>

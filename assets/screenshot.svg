@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f7fa" />
+      <stop offset="100%" stop-color="#d9e2ec" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="24" ry="24" fill="url(#bg)" />
+  <rect x="40" y="40" width="720" height="80" rx="16" ry="16" fill="#ffffff" stroke="#cbd6e2" stroke-width="2" />
+  <text x="60" y="75" font-family="Inter, Arial, sans-serif" font-size="24" fill="#1f2937">AppTranslator</text>
+  <text x="60" y="105" font-family="Inter, Arial, sans-serif" font-size="14" fill="#475569">A simple Google Translate plugin for your web pages.</text>
+  <rect x="60" y="150" width="680" height="220" rx="16" ry="16" fill="#ffffff" stroke="#cbd6e2" stroke-width="2" />
+  <rect x="80" y="180" width="120" height="36" rx="10" ry="10" fill="#2563eb" />
+  <text x="110" y="205" font-family="Inter, Arial, sans-serif" font-size="14" fill="#ffffff">English</text>
+  <rect x="220" y="180" width="100" height="36" rx="10" ry="10" fill="#0f172a" />
+  <text x="245" y="205" font-family="Inter, Arial, sans-serif" font-size="14" fill="#ffffff">Urdu</text>
+  <rect x="340" y="180" width="100" height="36" rx="10" ry="10" fill="#0f172a" />
+  <text x="365" y="205" font-family="Inter, Arial, sans-serif" font-size="14" fill="#ffffff">German</text>
+  <rect x="460" y="180" width="100" height="36" rx="10" ry="10" fill="#0f172a" />
+  <text x="487" y="205" font-family="Inter, Arial, sans-serif" font-size="14" fill="#ffffff">हिन्दी</text>
+  <text x="80" y="260" font-family="Inter, Arial, sans-serif" font-size="18" fill="#334155">Hello World</text>
+  <text x="80" y="290" font-family="Inter, Arial, sans-serif" font-size="16" fill="#475569">This website supports English and Urdu translation.</text>
+  <rect x="80" y="330" width="620" height="18" rx="9" ry="9" fill="#e2e8f0" />
+  <rect x="80" y="330" width="360" height="18" rx="9" ry="9" fill="#60a5fa" />
+</svg>

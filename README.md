@@ -15,7 +15,6 @@ Please, consider <a href="https://github.com/sponsors/IrfanGhuori">sponsor this 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/irfanghuoridev) 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=LinkedIn&logoColor=white)](https://linkedin.com/in/irfan-ghuori) 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=white)](https://github.com/IrfanGhuori)
-
 ![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=IrfanGhuori.AppTranslator)
 
 # AppTranslator

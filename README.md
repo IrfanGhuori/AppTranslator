@@ -25,7 +25,7 @@ Modern and lightweight translation with fully customizable language support.
 
 ## Table of Contents
 
-- [Demo](#demo)
+- <a href="https://irfanghuori.github.io/AppTranslator/"> Demo </a>
 - [CSS Example](#css-example)
 - [Features](#features)
 - [Folder Structure](#folder-structure)

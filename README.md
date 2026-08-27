@@ -18,8 +18,10 @@ Please, consider <a href="https://github.com/sponsors/IrfanGhuori">sponsor this 
 ![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=IrfanGhuori.AppTranslator)
 
 # AppTranslator
-Beautiful and lightweight Google Translate jQuery Plugin for websites.
-Modern and lightweight Google Translate jQuery Plugin with fully customizable language support.
+**Version 2.0**
+
+Beautiful and lightweight Google Translate plugin for websites, available as a jQuery plugin or React component.
+Modern and lightweight translation with fully customizable language support.
 
 ## Table of Contents
 
@@ -59,7 +61,7 @@ I set simple HTML you can easily design it as you wish. It supports every open-s
 
 ## Features
 
-- ✔ English & Urdu Only
+- ✔ English & Urdu other
 - ✔ Custom Language Buttons
 - ✔ Hide Google Translate Top Bar
 - ✔ Hide Google Branding & Links
@@ -103,6 +105,49 @@ project/
 More language codes can be found in the [Google Translate API documentation](https://cloud.google.com/translate/docs/languages).
 
 ## Installation
+
+### npm
+
+Install AppTranslator and its jQuery peer dependency:
+
+```bash
+npm install apptranslator jquery
+```
+
+Then load jQuery before the plugin in your page:
+
+```html
+<script src="node_modules/jquery/dist/jquery.min.js"></script>
+<script src="node_modules/apptranslator/assets/google-translate-plugin.js"></script>
+```
+
+For React projects, install React and import the React component:
+
+```bash
+npm install apptranslator react react-dom
+```
+
+```jsx
+import { ReactGoogleTranslate } from "apptranslator/react";
+
+export default function LanguageSwitcher() {
+  return <ReactGoogleTranslate />;
+}
+```
+
+Pass custom languages with Google Translate language codes when needed:
+
+```jsx
+<ReactGoogleTranslate
+  languages={[
+    { code: "en", label: "English" },
+    { code: "fr", label: "French" }
+  ]}
+  defaultLanguage="en"
+/>
+```
+
+### Manual
 
 1. Clone or download this repository.
 2. Open `index.html` in a browser.

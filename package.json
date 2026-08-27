@@ -1,0 +1,32 @@
+{
+  "name": "apptranslator",
+  "version": "2.0.0",
+  "description": "A lightweight Google Translate jQuery plugin for websites.",
+  "main": "assets/google-translate-plugin.js",
+  "exports": {
+    ".": "./assets/google-translate-plugin.js",
+    "./react": "./assets/ReactGoogleTranslate.jsx"
+  },
+  "files": [
+    "assets/google-translate-plugin.js",
+    "assets/ReactGoogleTranslate.jsx",
+    "assets/style.css",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "google-translate",
+    "jquery-plugin",
+    "translation",
+    "language-switcher"
+  ],
+  "peerDependencies": {
+    "jquery": ">=3.7.1",
+    "react": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}

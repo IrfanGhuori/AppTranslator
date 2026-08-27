@@ -5,29 +5,165 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Custom Google Translate Plugin</title>
+<title>AppTranslator | A clearer way to translate your site</title>
 
 <link rel="stylesheet" href="assets/style.css">
 
 </head>
 <body>
 
-<div id="translator">
+<header class="site-header">
+    <a class="brand" href="index.html" aria-label="AppTranslator home">
+        <span class="brand-mark">A</span>
+        <span>AppTranslator</span>
+    </a>
+    <nav aria-label="Main navigation">
+        <a class="nav-link active" href="#demo">Live demo</a>
+        <a class="nav-link" href="#usage">How to use</a>
+        <a class="nav-link" href="README.md">Documentation</a>
+        <a class="nav-link button" href="https://github.com/IrfanGhuori/AppTranslator/archive/refs/heads/main.zip" download="AppTranslator-2.0.0.zip">
+            Download
+        </a>
+    </nav>
+</header>
 
-    <ul>
-        <li data-lang="en">English</li>
-        <li data-lang="ur">Urdu</li>
-        <li data-lang="de">German</li>
-        <li data-lang="hi">हिन्दी</li>
-    </ul>
+<main>
+    <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> jQuery + React plugin · Version 2.0</p>
+            <h1 id="page-title">Make every word feel at home.</h1>
+            <p class="hero-text">A simple, polished language switcher powered by Google Translate. Use the jQuery plugin or React component and let visitors read your site their way.</p>
+            <a class="text-link" href="#demo">Try the translator <span aria-hidden="true">-&gt;</span></a>
+        </div>
+        <div class="hero-note" aria-label="Plugin highlights">
+            <div class="note-line"><span class="note-number">01</span><span>Choose a language</span></div>
+            <div class="note-line"><span class="note-number">02</span><span>The page updates</span></div>
+            <div class="note-line"><span class="note-number">03</span><span>Keep moving</span></div>
+        </div>
+    </section>
 
-</div>
+    <section class="demo-section" id="demo" aria-labelledby="demo-title">
+        <div class="section-heading">
+            <div>
+                <p class="section-kicker">See it in action</p>
+                <h2 id="demo-title">One switch. A more welcoming site.</h2>
+            </div>
+            <p class="section-description">Select a language below. AppTranslator hides the technical Google widget and keeps the experience in your design.</p>
+        </div>
 
-<h1>Hello World</h1>
+        <div class="translator-shell">
+            <div class="translator-topline">
+                <span class="live-indicator"><span></span> Live translation</span>
+                <span class="supported-label">4 languages available</span>
+            </div>
+            <div class="translator-content">
+                <div class="content-intro">
+                    <p class="content-label">A small message</p>
+                    <h3>Good ideas should be understood everywhere.</h3>
+                    <p>Start with one language. Grow into many. This demo shows how a custom control can make translation feel like a natural part of your website.</p>
+                </div>
+                <div class="language-panel">
+                    <div class="language-panel-heading">
+                        <span>Translate page to</span>
+                        <span class="language-count">01 / 04</span>
+                    </div>
+                    <div id="translator" class="language-list" role="group" aria-label="Choose a page language">
+                        <button type="button" class="language-option selected" data-lang="en" aria-pressed="true"><span>English</span><span class="language-code">EN</span></button>
+                        <button type="button" class="language-option" data-lang="ur" aria-pressed="false"><span>Urdu</span><span class="language-code">UR</span></button>
+                        <button type="button" class="language-option" data-lang="de" aria-pressed="false"><span>German</span><span class="language-code">DE</span></button>
+                        <button type="button" class="language-option" data-lang="hi" aria-pressed="false"><span>Hindi</span><span class="language-code">HI</span></button>
+                    </div>
+                    <p class="language-hint">Translation requires an internet connection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<p>
-This website supports English and Urdu translation.
-</p>
+    <section class="usage-section" id="usage" aria-labelledby="usage-title">
+        <div class="section-heading">
+            <div>
+                <p class="section-kicker">How to use it</p>
+                <h2 id="usage-title">Three small steps to add translation.</h2>
+            </div>
+            <p class="section-description">Add the plugin to any jQuery-powered page, then let your own controls decide how visitors change languages.</p>
+        </div>
+
+        <div class="feature-row usage-steps">
+            <div>
+                <span class="feature-index">01</span>
+                <div>
+                    <strong>Load the scripts</strong>
+                    <p>Place jQuery before the plugin file, near the end of your page.</p>
+                    <code>&lt;script src="https://code.jquery.com/jquery-3.7.1.min.js"&gt;&lt;/script&gt;<br>&lt;script src="assets/google-translate-plugin.js"&gt;&lt;/script&gt;</code>
+                </div>
+            </div>
+            <div>
+                <span class="feature-index">02</span>
+                <div>
+                    <strong>Add language controls</strong>
+                    <p>Put buttons or other clickable elements inside one wrapper. Every option needs a Google language code.</p>
+                    <code>&lt;div id="translator"&gt;<br>&nbsp;&nbsp;&lt;button data-lang="ur"&gt;Urdu&lt;/button&gt;<br>&lt;/div&gt;</code>
+                </div>
+            </div>
+            <div>
+                <span class="feature-index">03</span>
+                <div>
+                    <strong>Initialize the plugin</strong>
+                    <p>Run the plugin after the scripts and controls are available.</p>
+                    <code>$("#translator").customGoogleTranslate();</code>
+                </div>
+            </div>
+        </div>
+
+        <p class="usage-note"><strong>Remember:</strong> translation uses Google Translate, so test the page through localhost or a web server with an active internet connection.</p>
+
+        <div class="section-heading react-tutorial-heading">
+            <div>
+                <p class="section-kicker">React.js tutorial</p>
+                <h2>Use AppTranslator in a React app.</h2>
+            </div>
+            <p class="section-description">Install the package, import the component, and render it wherever you want your language switcher to appear.</p>
+        </div>
+
+        <div class="feature-row react-steps">
+            <div>
+                <span class="feature-index">01</span>
+                <div>
+                    <strong>Install the package</strong>
+                    <p>Install AppTranslator with React and React DOM.</p>
+                    <code>npm install apptranslator react react-dom</code>
+                </div>
+            </div>
+            <div>
+                <span class="feature-index">02</span>
+                <div>
+                    <strong>Import the component</strong>
+                    <p>Import the React version from the package’s React entry point.</p>
+                    <code>import { ReactGoogleTranslate } from "apptranslator/react";</code>
+                </div>
+            </div>
+            <div>
+                <span class="feature-index">03</span>
+                <div>
+                    <strong>Render the switcher</strong>
+                    <p>Place it in your component. Pass custom language codes when needed.</p>
+                    <code>return &lt;ReactGoogleTranslate /&gt;;</code>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="feature-row" aria-label="Plugin features">
+        <div><span class="feature-index">A</span><strong>Easy to add</strong><p>One wrapper, a few language codes, and you are ready.</p></div>
+        <div><span class="feature-index">B</span><strong>Quiet by design</strong><p>Your visitors get the language they need without extra clutter.</p></div>
+        <div><span class="feature-index">C</span><strong>Yours to style</strong><p>Bring your own colors, type, and interface to the controls.</p></div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <span>AppTranslator</span>
+    <span>Built for clearer web experiences.</span>
+</footer>
 
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
@@ -36,6 +172,11 @@ This website supports English and Urdu translation.
 <script>
 
 $("#translator").customGoogleTranslate();
+
+$("#translator").on("click", ".language-option", function() {
+    $(".language-option").removeClass("selected").attr("aria-pressed", "false");
+    $(this).addClass("selected").attr("aria-pressed", "true");
+});
 
 </script>
 

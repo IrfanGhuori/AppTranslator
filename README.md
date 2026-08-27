@@ -10,6 +10,7 @@ Please, consider <a href="https://github.com/sponsors/IrfanGhuori">sponsor this 
 </p>
 
 
+
 [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/Irfan_Ghuori) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/irfan.whitehead) 
 [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/irfanghuori_) 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/irfanghuoridev) 
@@ -18,7 +19,9 @@ Please, consider <a href="https://github.com/sponsors/IrfanGhuori">sponsor this 
 ![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=IrfanGhuori.AppTranslator)
 
 # AppTranslator
+### Important: It works only on a hosting server. You can use any localhost like XAMPP, WAMP, etc.
 **Version 2.0**
+
 
 Beautiful and lightweight Google Translate plugin for websites, available as a jQuery plugin or React component.
 Modern and lightweight translation with fully customizable language support.

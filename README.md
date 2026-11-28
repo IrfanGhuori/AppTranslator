@@ -181,7 +181,22 @@ OR
   <button class="gt-btn" data-lang="hi">हिन्दी</button>
 </div>
 ```
-iMPPORTANT IS TO USE `data-lang` ATTRIBUTE TO SPECIFY THE LANGUAGE CODE FOR EACH BUTTON OR LIST ITEM.
+
+You can also use a `<select>` element. Set each option's `value` to its Google Translate language code:
+
+```html
+<div id="translator">
+  <select aria-label="Choose a language">
+    <option value="">Choose a language</option>
+    <option value="en">English</option>
+    <option value="ur">Urdu</option>
+    <option value="de">German</option>
+    <option value="hi">हिन्दी</option>
+  </select>
+</div>
+```
+
+For buttons and list items, use the `data-lang` attribute to specify each language code. For select options, use their `value` attribute (or `data-lang` if you prefer).
 
 2. Include jQuery and the plugin script:
 

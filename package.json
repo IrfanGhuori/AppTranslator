@@ -1,6 +1,6 @@
 {
   "name": "apptranslator",
-  "version": "2.0.0",
+  "version": "2.2.0",
   "description": "A lightweight Google Translate jQuery plugin for websites.",
   "main": "assets/google-translate-plugin.js",
   "exports": {
